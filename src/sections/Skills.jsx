@@ -52,6 +52,7 @@ const skillCategories = [
     skills: [
       { name: 'MySQL', icon: '🐬' },
       { name: 'MongoDB', icon: '🍃' },
+      { name: 'PostgreSQL', icon: '🐘' },
     ],
   },
   {
@@ -64,6 +65,8 @@ const skillCategories = [
       { name: 'AWS', icon: '☁️' },
       { name: 'Postman', icon: '📮' },
       { name: 'Jenkins', icon: '🔧' },
+      { name: 'Docker', icon: '🐳' },
+      { name: 'Azure', icon: '🔷' },
     ],
   },
 ];

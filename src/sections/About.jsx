@@ -52,7 +52,7 @@ const About = () => {
             }}
           >
             <Typography variant="body1" color="text.secondary" sx={{ mb: 2, lineHeight: 1.8 }}>
-              I am a <strong>backend-focused Full Stack Developer</strong> with 2+ years of
+              I am a <strong>backend-focused Full Stack Developer</strong> with 3+ years of
               experience building production-grade applications. My expertise spans{' '}
               <strong>Node.js, Express, ASP.NET Core, GraphQL, and MySQL</strong>, with a strong
               focus on creating scalable, maintainable systems.
